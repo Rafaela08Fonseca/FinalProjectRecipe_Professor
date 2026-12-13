@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FinalProjectRecipe/FinalProjectRecipe.csproj" />
+  <Project Path="RecipeModels/RecipeModels.csproj" Id="0310ff2b-b76e-4557-8303-33c50782a5aa" />
+</Solution>
